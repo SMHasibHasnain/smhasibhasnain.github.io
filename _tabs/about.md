@@ -19,21 +19,9 @@ I'm **S M Hasib Hasnain**, a software engineering student passionate about build
 - Exploring full-stack development with Java and modern web tools
 - Sharing tutorials, notes, and project ideas for learners like me
 
-### 🧠 Interests
-
-- Java & Android Dev
-- Algorithms & DSA
-- Creative tech for Bengali culture (text games, stories)
-- Building platforms for coders
-
-### 🛠 Tech Stack
-
-- **Languages**: Java, C, HTML, CSS, JavaScript
-- **Tools**: VS Code, GitHub, Netlify, WordPress, Figma
-- **Learning**: React, Spring Boot, Firebase
-
 > This blog is a reflection of my growth, learnings, and experiments.  
 > Thanks for stopping by! 🌱
 
 📫 Contact me: `hasibhasnain01@gmail.com`
+My main website: `https://hasibhasnain.com`
 
