@@ -1,5 +1,9 @@
 #  The contact options.
 
+- type: homepage
+  icon: "fas fa-globe"
+  url: "https://hasibhasnain.com/"
+
 - type: github
   icon: "fab fa-github"
 

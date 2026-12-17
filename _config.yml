@@ -35,15 +35,16 @@ social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
   name: S M Hasib Hasnain
-  email: hasibhasnain01@gamil.com # change to your email address
+  email: hasibhasnain01@gmail.com # change to your email address
   links:
-    # The first element serves as the copyright owner's link
-    # - https://twitter.com/username # change to your Twitter homepage
-    - https://github.com/smhasibhasnain # change to your GitHub homepage
-    # Uncomment below to add more social links
+    # The first element serves as the copyright owner's link, so the footer
+    # name on every page points at the main website. These links also become
+    # the sameAs list in the structured data, which tells Google these
+    # profiles and the main site belong to the same person.
+    - https://hasibhasnain.com
+    - https://github.com/smhasibhasnain
     - https://www.facebook.com/hasibhasnain01
     - https://www.linkedin.com/in/hasibhasnain
-				- https://hasibhasnain.com
 
 # Site Verification Settings
 webmaster_verifications:

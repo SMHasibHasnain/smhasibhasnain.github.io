@@ -22,6 +22,7 @@ I'm **S M Hasib Hasnain**, a software engineering student passionate about build
 > This blog is a reflection of my growth, learnings, and experiments.  
 > Thanks for stopping by! 🌱
 
-📫 Contact me: `hasibhasnain01@gmail.com`
-My main website: `https://hasibhasnain.com`
+📫 Contact me: [hasibhasnain01@gmail.com](mailto:hasibhasnain01@gmail.com)
+
+🌐 My main website: <a rel="me" href="https://hasibhasnain.com/">S M Hasib Hasnain — hasibhasnain.com</a>
 
